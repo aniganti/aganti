@@ -1,23 +1,29 @@
-# Hi, I'm Ani Ganti
+# I build AI workflows for high-stakes financial systems — and I ship alongside my engineering team.
 
-Principal Product Manager at [Wrapbook](https://www.wrapbook.com), where I ship AI forward payroll software for the entertainment industry. I'm technically fluent, build Claude skills and plugins for internal enablement, open PRs, and build alongside my engineering team -- not just specs and tickets.
+Principal Product Manager at [Wrapbook](https://www.wrapbook.com), where I apply AI and automation to complex, regulated domains — payroll, payments, tax compliance — where getting it wrong has real financial consequences.
 
-I'm focused on applying AI and automation to complex, regulated domains where getting it wrong has real financial consequences.
+I don't just write specs. I open PRs, and build Claude Code plugins that my team uses daily.
+
+## What I build
+
+- **[PM Superpowers](https://github.com/aniganti/pm-superpowers)** — A Claude Code plugin marketplace that turns proven strategy frameworks (VRIO, moat analysis, pre-mortems) into structured AI workflows PMs can run in their terminal. Built with sub-agents, slash commands, and framework-grounded skill sessions.
 
 ## What I work on
 
-- Worke closely with tech leads to design, architect and ship core infrastructure like messaging and RBAC that the rest of Wrapbook relies on and consumes to process payroll and payments across union and non-union entertainment productions
-- Build AI-assisted workflows that reduce manual intervention in high-compliance financial operations
-- Write production code and review PRs in a monorepo serving thousands of production companies
-- Design agentic automation for repetitive back-office processes in entertainment payroll
-- Prototype with LLMs to accelerate product discovery -- from concept to working software in hours, not weeks
+- AI-assisted compliance validation for union and non-union payroll rules
+- Agentic automation for repetitive operations
+- Core platform infrastructure — messaging systems, RBAC — consumed across the product
+- Prompt engineering and eval design for financial accuracy and auditability
+- LLM cost modeling and production tradeoff analysis for AI features
+- Rapid prototyping with LLMs to compress product discovery cycles
 
-## About me
+## How I think about product
 
-I'm a technically fluent PM with over a decade of experience building and shipping products in fintech, e-commerce, HCM and banking. I believe the best product decisions come from understanding the codebase deeply enough to understand the tradeoffs between what's cheap, what's expensive, and what's architecturally dangerous. I've spent my career at the intersection of product and engineering, and I'm most effective when I can move between a product strategy doc and a pull request in the same afternoon.
+I've spent 10+ years at the intersection of product and engineering across fintech, e-commerce, HCM, and banking. The best product decisions come from understanding the codebase deeply enough to evaluate the tradeoffs — what's cheap, what's expensive, and what's architecturally dangerous. I'm most effective when I can move between a strategy doc and a pull request in the same afternoon.
 
-Before Wrapbook, I built products across fintech and enterprise SaaS. I'm particularly drawn to domains where software has to be both correct and fast -- payroll, payments, tax compliance -- and where AI can meaningfully reduce the burden on humans doing tedious, high-stakes work.
+I'm drawn to domains where software has to be both correct and fast, and where AI can meaningfully reduce the burden on humans doing tedious, high-stakes work.
 
 ## Links
 
 - [LinkedIn](https://www.linkedin.com/in/aniganti)
+- [PM Superpowers](https://github.com/aniganti/pm-superpowers) — Claude Code plugin for product strategy
