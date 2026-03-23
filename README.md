@@ -10,7 +10,6 @@ I don't just write specs. I open PRs, and build Claude Code plugins that my team
 
 ## What I work on
 
-- AI-assisted compliance validation for union and non-union payroll rules
 - Agentic automation for repetitive operations
 - Core platform infrastructure — messaging systems, RBAC — consumed across the product
 - Prompt engineering and eval design for financial accuracy and auditability
