@@ -1,4 +1,4 @@
-# I build AI workflows for high-stakes financial systems — and I ship alongside my engineering team.
+# I build AI workflows for financial systems.
 
 Principal Product Manager at [Wrapbook](https://www.wrapbook.com), where I apply AI and automation to complex, regulated domains — payroll, payments, tax compliance — where getting it wrong has real financial consequences.
 
