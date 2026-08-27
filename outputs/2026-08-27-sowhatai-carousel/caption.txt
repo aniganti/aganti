@@ -1,0 +1,21 @@
+Claude Opus 5 has a 1 million token context window - 750,000 words in a single prompt, no long-context surcharge.
+
+Most people are still pasting in one file at a time.
+
+That was the right habit when context windows were small.
+
+It is now the single biggest thing holding back your output.
+
+The bottleneck moved.
+
+It is not the model any more - it is what you are willing to give it.
+
+These 5 prompts only work because you can paste everything at once.
+
+The whole codebase. A year of support tickets. Every contract you have signed.
+
+Save these for the next time you catch yourself summarising something before you paste it.
+
+Send this to whoever is still doing this one file at a time.
+
+#SoWhatAI #ClaudeAI #AIProductivity #PromptEngineering #AITools
